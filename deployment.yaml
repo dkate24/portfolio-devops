@@ -19,7 +19,7 @@ spec:
       containers:
 
         - name: nginx
-          image: DOCKER_USERNAME/portfolio:initial
+          image: lirena00/portfolio:initial
 
           ports:
             - containerPort: 80
