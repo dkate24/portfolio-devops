@@ -2,6 +2,7 @@ apiVersion: apps/v1
 kind: Deployment
 metadata:
   name: portfolio
+
 spec:
   replicas: 2
 
@@ -16,8 +17,9 @@ spec:
 
     spec:
       containers:
+
         - name: nginx
-          image: lirena00/portfolio:initial
+          image: DOCKER_USERNAME/portfolio:initial
 
           ports:
             - containerPort: 80
@@ -34,3 +36,21 @@ spec:
             httpGet:
               path: /
               port: 80
+
+        - name: nginx-exporter
+          image: nginx/nginx-prometheus-exporter:1.5.1
+
+          args:
+            - --nginx.scrape-uri=http://127.0.0.1:8081/stub_status
+
+          ports:
+            - name: metrics
+              containerPort: 9113
+
+          resources:
+            requests:
+              cpu: "25m"
+              memory: "32Mi"
+            limits:
+              cpu: "100m"
+              memory: "64Mi"
