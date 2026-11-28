@@ -54,9 +54,10 @@ pipeline {
             steps {
                 sh '''
                     kubectl apply -f service.yaml
+
                     sed "s|image: $IMAGE:initial|image: $IMAGE:$BUILD_NUMBER|" \
                     deployment.yaml | kubectl apply -f -
-                    
+
                     kubectl rollout status deployment/portfolio \
                       --timeout=180s
                 '''
