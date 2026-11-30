@@ -1,46 +1,67 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
-    <title>My Portfolio</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Swasti Shukla, Computer Science Engineering student specializing in Cloud Computing and DevOps.">
+  <title>Swasti Shukla</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-    <header>
-        <h1>Saksham Kushwaha</h1>
-        <p>Computer Science | Cloud & DevOps</p>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="page">
+    <header class="header">
+      <a class="name" href="./">Swasti Shukla</a>
+      <nav aria-label="Page navigation">
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+      </nav>
     </header>
-
-    <section>
-        <h2>About Me</h2>
-        <p>
-            this is v4
-            I am a Computer Science student interested
-            in web development, cloud computing and DevOps.
-        </p>
-    </section>
-
-    <section>
-        <h2>Skills</h2>
-        <p>HTML, CSS, JavaScript, Docker, Kubernetes, AWS</p>
-    </section>
-
-    <section>
+    <main id="main">
+      <section class="intro" aria-labelledby="intro-title">
+        <h1 id="intro-title">Hi, I'm Swasti.</h1>
+        <p>I'm a third-year B.Tech Computer Science Engineering student specializing in <strong>Cloud Computing and DevOps.</strong></p>
+        <p>I've worked on AI chatbots and IoT systems during my internships, and I'm currently building <a href="#projects">Udyam AI</a>, a project focused on MSME schemes.</p>
+      </section>
+      <section class="section" id="experience">
+        <h2>Experience</h2>
+        <div class="section-body">
+          <article class="entry">
+            <div class="entry-heading"><h3>Easy Pregnancy</h3><span class="note">Internship</span></div>
+            <p class="role">AI Chatbot Development</p>
+            <p>Developed an AI chatbot as part of my internship, working on conversational software.</p>
+          </article>
+          <article class="entry">
+            <div class="entry-heading"><h3>MNNIT Allahabad</h3><span class="note">Internship</span></div>
+            <p class="role">IoT &amp; Cloud Computing</p>
+            <p>Worked on Internet of Things (IoT), exploring the integration of fog computing with cloud computing.</p>
+          </article>
+        </div>
+      </section>
+      <section class="section" id="projects">
         <h2>Projects</h2>
-
-        <h3>Blobz</h3>
-        <p>An open-source avatar generation library.</p>
-
-        <h3>Monochromate</h3>
-        <p>A browser extension for grayscale browsing.</p>
-    </section>
-
-    <footer>
-        <p>Deployed using AWS, Docker, Kubernetes and Jenkins.</p>
-    </footer>
-
+        <div class="section-body">
+          <article class="entry">
+            <div class="entry-heading"><h3>Udyam AI</h3><span class="note">In progress</span></div>
+            <p>A project focused on schemes for Micro, Small and Medium Enterprises (MSMEs).</p>
+          </article>
+          <article class="entry">
+            <div class="entry-heading"><h3>Personal portfolio</h3></div>
+            <p>This website is built with HTML and CSS, served by Nginx and deployed on AWS using Docker, Kubernetes and Jenkins.</p>
+          </article>
+        </div>
+      </section>
+      <section class="section" id="skills">
+        <h2>Skills</h2>
+        <dl class="section-body skills">
+          <div><dt>Web development</dt><dd>HTML, CSS, JavaScript</dd></div>
+          <div><dt>Cloud &amp; infrastructure</dt><dd>AWS, Cloud Computing, DevOps</dd></div>
+          <div><dt>Other areas</dt><dd>IoT, Fog Computing</dd></div>
+        </dl>
+      </section>
+    </main>
+    <footer><span>Swasti Shukla</span><a href="#main">Back to top</a></footer>
+  </div>
 </body>
 </html>
